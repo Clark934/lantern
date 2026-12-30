@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="780" viewBox="0 0 1240 780">
+<rect width="1240" height="780" fill="#ffffff"/>
+<text x="620.0" y="44" font-family="'Comic Sans MS','Segoe Print','PingFang SC','Microsoft YaHei',sans-serif" font-size="30" font-weight="bold" fill="#1e1e1e" text-anchor="middle">Lantern 架构</text>
+<defs><marker id="ah" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L9,3 L0,6 Z" fill="#1e1e1e"/></marker><marker id="ahr" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L9,3 L0,6 Z" fill="#c92a2a"/></marker></defs>
+<rect x="40" y="90" width="330" height="330" rx="14" fill="#e9ecef" stroke="#1e1e1e" stroke-width="2.6" stroke-dasharray="9 7"/>
+<text x="205.0" y="261.84" font-family="'Comic Sans MS','Segoe Print','PingFang SC','Microsoft YaHei',sans-serif" font-size="19" fill="#1e1e1e" text-anchor="middle"></text>
+<rect x="75" y="145" width="260" height="105" rx="14" fill="#a5d8ff" stroke="#1e1e1e" stroke-width="2.6"/>
+<text x="205.0" y="191.99" font-family="'Comic Sans MS','Segoe Print','PingFang SC','Microsoft YaHei',sans-serif" font-size="19" font-weight="bold" fill="#1e1e1e" text-anchor="middle">Agent 运行时</text>
+<text x="205.0" y="216.69" font-family="'Comic Sans MS','Segoe Print','PingFang SC','Microsoft YaHei',sans-serif" font-size="19" fill="#1e1e1e" text-anchor="middle">读邮件 · 调工具</text>
+<rect x="75" y="285" width="260" height="105" rx="14" fill="#a5d8ff" stroke="#1e1e1e" stroke-width="2.6"/>
+<text x="205.0" y="331.98999999999995" font-family="'Comic Sans MS','Segoe Print','PingFang SC','Microsoft YaHei',sans-serif" font-size="19" font-weight="bold" fill="#1e1e1e" text-anchor="middle">Automation</text>
+<text x="205.0" y="356.68999999999994" font-family="'Comic Sans MS','Segoe Print','PingFang SC','Microsoft YaHei',sans-serif" font-size="19" fill="#1e1e1e" text-anchor="middle">定时 + 心跳</text>
+<rect x="455" y="90" width="320" height="330" rx="14" fill="#ffec99" stroke="#1e1e1e" stroke-width="2.6" stroke-dasharray="9 7"/>
+<text x="615.0" y="261.84" font-family="'Comic Sans MS','Segoe Print','PingFang SC','Microsoft YaHei',sans-serif" font-size="19" fill="#1e1e1e" text-anchor="middle"></text>
+<rect x="480" y="175" width="270" height="130" rx="14" fill="#ffd8a8" stroke="#1e1e1e" stroke-width="2.6"/>
+<text x="615.0" y="234.78" font-family="'Comic Sans MS','Segoe Print','PingFang SC','Microsoft YaHei',sans-serif" font-size="18" font-weight="bold" fill="#1e1e1e" text-anchor="middle">Trusted tool policy</text>
+<text x="615.0" y="258.18" font-family="'Comic Sans MS','Segoe Print','PingFang SC','Microsoft YaHei',sans-serif" font-size="18" fill="#1e1e1e" text-anchor="middle">fail-closed 拦截</text>
+<rect x="860" y="90" width="340" height="430" rx="14" fill="#b2f2bb" stroke="#1e1e1e" stroke-width="2.6" stroke-dasharray="9 7"/>
+<text x="1030.0" y="311.84" font-family="'Comic Sans MS','Segoe Print','PingFang SC','Microsoft YaHei',sans-serif" font-size="19" fill="#1e1e1e" text-anchor="middle"></text>
+<rect x="882" y="145" width="152" height="95" rx="14" fill="#b2f2bb" stroke="#1e1e1e" stroke-width="2.6"/>
+<text x="958.0" y="198.62" font-family="'Comic Sans MS','Segoe Print','PingFang SC','Microsoft YaHei',sans-serif" font-size="17" fill="#1e1e1e" text-anchor="middle">History + 审计</text>
+<rect x="1042" y="145" width="142" height="95" rx="14" fill="#b2f2bb" stroke="#1e1e1e" stroke-width="2.6"/>
+<text x="1113.0" y="187.85999999999999" font-family="'Comic Sans MS','Segoe Print','PingFang SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="bold" fill="#1e1e1e" text-anchor="middle">Record</text>
+<text x="1113.0" y="208.66" font-family="'Comic Sans MS','Segoe Print','PingFang SC','Microsoft YaHei',sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle">登记</text>
+<rect x="882" y="265" width="152" height="95" rx="14" fill="#99e9f2" stroke="#1e1e1e" stroke-width="2.6"/>
+<text x="958.0" y="307.57" font-family="'Comic Sans MS','Segoe Print','PingFang SC','Microsoft YaHei',sans-serif" font-size="17" font-weight="bold" fill="#1e1e1e" text-anchor="middle">Watcher</text>
+<text x="958.0" y="329.67" font-family="'Comic Sans MS','Segoe Print','PingFang SC','Microsoft YaHei',sans-serif" font-size="17" fill="#1e1e1e" text-anchor="middle">文件审计</text>
+<rect x="1036" y="265" width="152" height="95" rx="14" fill="#d0bfff" stroke="#1e1e1e" stroke-width="2.6"/>
+<text x="1112.0" y="307.86" font-family="'Comic Sans MS','Segoe Print','PingFang SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="bold" fill="#1e1e1e" text-anchor="middle">凌晨整理</text>
+<text x="1112.0" y="328.66" font-family="'Comic Sans MS','Segoe Print','PingFang SC','Microsoft YaHei',sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle">(Dream)</text>
+<rect x="958" y="385" width="150" height="95" rx="14" fill="#ffd8a8" stroke="#1e1e1e" stroke-width="2.6"/>
+<text x="1033.0" y="427.57" font-family="'Comic Sans MS','Segoe Print','PingFang SC','Microsoft YaHei',sans-serif" font-size="17" font-weight="bold" fill="#1e1e1e" text-anchor="middle">Wait</text>
+<text x="1033.0" y="449.67" font-family="'Comic Sans MS','Segoe Print','PingFang SC','Microsoft YaHei',sans-serif" font-size="17" fill="#1e1e1e" text-anchor="middle">截止时间</text>
+<rect x="260" y="620" width="720" height="80" rx="14" fill="#ffffff" stroke="#1e1e1e" stroke-width="2.6"/>
+<text x="620.0" y="666.84" font-family="'Comic Sans MS','Segoe Print','PingFang SC','Microsoft YaHei',sans-serif" font-size="19" fill="#1e1e1e" text-anchor="middle">MEMORY.md + memory/  —  你的 Markdown，你的硬盘</text>
+<rect x="75" y="500" width="200" height="95" rx="14" fill="#ffc9c9" stroke="#1e1e1e" stroke-width="2.6"/>
+<text x="175.0" y="541.99" font-family="'Comic Sans MS','Segoe Print','PingFang SC','Microsoft YaHei',sans-serif" font-size="19" font-weight="bold" fill="#1e1e1e" text-anchor="middle">主人</text>
+<text x="175.0" y="566.69" font-family="'Comic Sans MS','Segoe Print','PingFang SC','Microsoft YaHei',sans-serif" font-size="19" fill="#1e1e1e" text-anchor="middle">你</text>
+<path d="M335,195 Q410,217 488,220" fill="none" stroke="#1e1e1e" stroke-width="2.6" stroke-linecap="round" marker-end="url(#ah)"/>
+<text x="411.5" y="180.0" font-family="'Comic Sans MS','Segoe Print','PingFang SC','Microsoft YaHei',sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle" stroke="#ffffff" stroke-width="4" paint-order="stroke">每次工具调用</text>
+<path d="M615,305 Q601,462 615,618" fill="none" stroke="#1e1e1e" stroke-width="2.6" stroke-linecap="round" marker-end="url(#ah)"/>
+<text x="700" y="470.0" font-family="'Comic Sans MS','Segoe Print','PingFang SC','Microsoft YaHei',sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle" stroke="#ffffff" stroke-width="4" paint-order="stroke">放行的写入</text>
+<path d="M750,200 Q926,235 1105,242" fill="none" stroke="#1e1e1e" stroke-width="2.6" stroke-linecap="round" marker-end="url(#ah)"/>
+<text x="815" y="162.0" font-family="'Comic Sans MS','Segoe Print','PingFang SC','Microsoft YaHei',sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle" stroke="#ffffff" stroke-width="4" paint-order="stroke">查登记</text>
+<path d="M965,430 Q653,369 337,335" fill="none" stroke="#1e1e1e" stroke-width="2.6" stroke-linecap="round" marker-end="url(#ah)"/>
+<text x="520" y="418.0" font-family="'Comic Sans MS','Segoe Print','PingFang SC','Microsoft YaHei',sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle" stroke="#ffffff" stroke-width="4" paint-order="stroke">唤醒 / 告知</text>
+<path d="M1100,360 Q970,479 860,618" fill="none" stroke="#1e1e1e" stroke-width="2.6" stroke-linecap="round" marker-end="url(#ah)"/>
+<text x="1030" y="500.0" font-family="'Comic Sans MS','Segoe Print','PingFang SC','Microsoft YaHei',sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle" stroke="#ffffff" stroke-width="4" paint-order="stroke">落盘操作</text>
+<path d="M920,360 Q799,480 700,618" fill="none" stroke="#1e1e1e" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="8 6" marker-end="url(#ah)"/>
+<text x="790" y="520.0" font-family="'Comic Sans MS','Segoe Print','PingFang SC','Microsoft YaHei',sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle" stroke="#ffffff" stroke-width="4" paint-order="stroke">审计</text>
+<path d="M205,500 Q211,446 205,392" fill="none" stroke="#1e1e1e" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="8 6" marker-end="url(#ah)"/>
+<text x="205" y="122" font-family="'Comic Sans MS','Segoe Print','PingFang SC','Microsoft YaHei',sans-serif" font-size="19" fill="#1e1e1e" text-anchor="middle">OpenClaw 底座（pin 版本）</text>
+<text x="615" y="122" font-family="'Comic Sans MS','Segoe Print','PingFang SC','Microsoft YaHei',sans-serif" font-size="19" fill="#1e1e1e" text-anchor="middle">Lantern 插件 （进程内）</text>
+<text x="1030" y="122" font-family="'Comic Sans MS','Segoe Print','PingFang SC','Microsoft YaHei',sans-serif" font-size="19" fill="#1e1e1e" text-anchor="middle">Lantern daemon（独立系统用户）</text>
+</svg>

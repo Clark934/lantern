@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="560" viewBox="0 0 1240 560">
+<rect width="1240" height="560" fill="#ffffff"/>
+<text x="620.0" y="44" font-family="'Comic Sans MS','Segoe Print','PingFang SC','Microsoft YaHei',sans-serif" font-size="30" font-weight="bold" fill="#1e1e1e" text-anchor="middle">Nightly tidy-up (Dream): atomic operations only</text>
+<defs><marker id="ah" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L9,3 L0,6 Z" fill="#1e1e1e"/></marker><marker id="ahr" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L9,3 L0,6 Z" fill="#c92a2a"/></marker></defs>
+<rect x="50" y="150" width="240" height="115" rx="14" fill="#a5d8ff" stroke="#1e1e1e" stroke-width="2.6"/>
+<text x="170.0" y="201.99" font-family="'Comic Sans MS','Segoe Print','PingFang SC','Microsoft YaHei',sans-serif" font-size="19" font-weight="bold" fill="#1e1e1e" text-anchor="middle">Daily notes +</text>
+<text x="170.0" y="226.69" font-family="'Comic Sans MS','Segoe Print','PingFang SC','Microsoft YaHei',sans-serif" font-size="19" fill="#1e1e1e" text-anchor="middle">MEMORY.md index</text>
+<rect x="370" y="150" width="260" height="115" rx="14" fill="#d0bfff" stroke="#1e1e1e" stroke-width="2.6"/>
+<text x="500.0" y="201.99" font-family="'Comic Sans MS','Segoe Print','PingFang SC','Microsoft YaHei',sans-serif" font-size="19" font-weight="bold" fill="#1e1e1e" text-anchor="middle">Model, zero tools</text>
+<text x="500.0" y="226.69" font-family="'Comic Sans MS','Segoe Print','PingFang SC','Microsoft YaHei',sans-serif" font-size="19" fill="#1e1e1e" text-anchor="middle">proposes an op list</text>
+<rect x="370" y="330" width="260" height="100" rx="14" fill="#ffec99" stroke="#1e1e1e" stroke-width="2.6"/>
+<text x="500.0" y="374.78000000000003" font-family="'Comic Sans MS','Segoe Print','PingFang SC','Microsoft YaHei',sans-serif" font-size="18" font-weight="bold" fill="#1e1e1e" text-anchor="middle">merge · retire · demote</text>
+<text x="500.0" y="398.18" font-family="'Comic Sans MS','Segoe Print','PingFang SC','Microsoft YaHei',sans-serif" font-size="18" fill="#1e1e1e" text-anchor="middle">(no add, no reword)</text>
+<rect x="710" y="150" width="260" height="115" rx="14" fill="#ffd8a8" stroke="#1e1e1e" stroke-width="2.6"/>
+<text x="840.0" y="190.57999999999998" font-family="'Comic Sans MS','Segoe Print','PingFang SC','Microsoft YaHei',sans-serif" font-size="18" font-weight="bold" fill="#1e1e1e" text-anchor="middle">Daemon validates</text>
+<text x="840.0" y="213.98" font-family="'Comic Sans MS','Segoe Print','PingFang SC','Microsoft YaHei',sans-serif" font-size="18" fill="#1e1e1e" text-anchor="middle">≤25% leaves · protected</text>
+<text x="840.0" y="237.38" font-family="'Comic Sans MS','Segoe Print','PingFang SC','Microsoft YaHei',sans-serif" font-size="18" fill="#1e1e1e" text-anchor="middle">entries untouched</text>
+<rect x="710" y="330" width="260" height="100" rx="14" fill="#b2f2bb" stroke="#1e1e1e" stroke-width="2.6"/>
+<text x="840.0" y="374.48999999999995" font-family="'Comic Sans MS','Segoe Print','PingFang SC','Microsoft YaHei',sans-serif" font-size="19" font-weight="bold" fill="#1e1e1e" text-anchor="middle">Daemon applies</text>
+<text x="840.0" y="399.18999999999994" font-family="'Comic Sans MS','Segoe Print','PingFang SC','Microsoft YaHei',sans-serif" font-size="19" fill="#1e1e1e" text-anchor="middle">kept entries verbatim</text>
+<rect x="1010" y="330" width="200" height="100" rx="14" fill="#99e9f2" stroke="#1e1e1e" stroke-width="2.6"/>
+<text x="1110.0" y="374.78000000000003" font-family="'Comic Sans MS','Segoe Print','PingFang SC','Microsoft YaHei',sans-serif" font-size="18" font-weight="bold" fill="#1e1e1e" text-anchor="middle">Snapshot + Undo</text>
+<text x="1110.0" y="398.18" font-family="'Comic Sans MS','Segoe Print','PingFang SC','Microsoft YaHei',sans-serif" font-size="18" fill="#1e1e1e" text-anchor="middle">restores all</text>
+<path d="M290,207 Q329,212 368,207" fill="none" stroke="#1e1e1e" stroke-width="2.6" stroke-linecap="round" marker-end="url(#ah)"/>
+<path d="M500,265 Q496,296 500,328" fill="none" stroke="#1e1e1e" stroke-width="2.6" stroke-linecap="round" marker-end="url(#ah)"/>
+<path d="M630,380 Q677,315 708,240" fill="none" stroke="#1e1e1e" stroke-width="2.6" stroke-linecap="round" marker-end="url(#ah)"/>
+<path d="M840,265 Q836,296 840,328" fill="none" stroke="#1e1e1e" stroke-width="2.6" stroke-linecap="round" marker-end="url(#ah)"/>
+<path d="M970,380 Q989,382 1008,380" fill="none" stroke="#1e1e1e" stroke-width="2.6" stroke-linecap="round" marker-end="url(#ah)"/>
+<path d="M710,180 Q671,175 632,180" fill="none" stroke="#c92a2a" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="8 6" marker-end="url(#ahr)"/>
+<text x="671.0" y="140.0" font-family="'Comic Sans MS','Segoe Print','PingFang SC','Microsoft YaHei',sans-serif" font-size="16" fill="#c92a2a" text-anchor="middle" stroke="#ffffff" stroke-width="4" paint-order="stroke">invalid → reject,</text>
+<text x="671.0" y="160.0" font-family="'Comic Sans MS','Segoe Print','PingFang SC','Microsoft YaHei',sans-serif" font-size="16" fill="#c92a2a" text-anchor="middle" stroke="#ffffff" stroke-width="4" paint-order="stroke">files untouched</text>
+<text x="620" y="510" font-family="'Comic Sans MS','Segoe Print','PingFang SC','Microsoft YaHei',sans-serif" font-size="30" fill="#1e1e1e" text-anchor="middle">🌙</text>
+</svg>

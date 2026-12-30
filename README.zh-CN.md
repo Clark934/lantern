@@ -25,11 +25,21 @@ record_forget，一次性、十分钟过期），否则拦截。整文件覆盖�
 同样被抓住。历史记录放在守护进程独立系统用户独占的目录里，agent 没有写
 路径。你自己手改手删永远可以，Lantern 只拦 agent。
 
+<p align="center">
+  <img src="assets/readme/memory-guard.zh-CN.svg" width="860" alt="记忆防误删流程">
+</p>
+<p align="center"><sub><a href="assets/readme/memory-guard.zh-CN.excalidraw">Excalidraw 源文件</a></sub></p>
+
 ### 2. 凌晨整理（Dream），只许原子操作
 
 夜里模型只回一份操作列表：merge、retire、demote，守护进程代码校验后落盘。
 不许新增、不许改写：保留条目逐字不变，单次移出上限 25%，受保护条目
 （主人规则、疑似密钥）不参与，一次 Undo 全还原。模型自己不碰文件。
+
+<p align="center">
+  <img src="assets/readme/tidy-up.zh-CN.svg" width="860" alt="凌晨整理流程">
+</p>
+<p align="center"><sub><a href="assets/readme/tidy-up.zh-CN.excalidraw">Excalidraw 源文件</a></sub></p>
 
 ### 3. 只读巡检，和不会静默过期的 Wait
 
@@ -39,6 +49,22 @@ record_forget，一次性、十分钟过期），否则拦截。整文件覆盖�
 
 你说「回执到了告诉我」，这就是一个带截止时间的 Wait。等到了唤醒对话，
 到期没等到也会告诉你。Wait 绝不静默过期，agent 自己造成的事件不算等到。
+
+<p align="center">
+  <img src="assets/readme/wait.zh-CN.svg" width="860" alt="Wait 触发器流程">
+</p>
+<p align="center"><sub><a href="assets/readme/wait.zh-CN.excalidraw">Excalidraw 源文件</a></sub></p>
+
+## 架构
+
+<p align="center">
+  <img src="assets/readme/architecture.zh-CN.svg" width="860" alt="Lantern 架构">
+</p>
+<p align="center"><sub><a href="assets/readme/architecture.zh-CN.excalidraw">Excalidraw 源文件</a></sub></p>
+
+拆两件是有意的：插件在工具调用路径上做拦截，daemon 独占 history 和状态，
+agent 碰不到。与底座的耦合故意压小——trusted tool policy、session 事件、
+记忆文件格式——底座可换。
 
 ## 状态
 

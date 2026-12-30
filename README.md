@@ -30,6 +30,11 @@ way. History lives in a directory owned by the daemon's own OS user — the
 agent has no write path to it. You can always edit or delete your own memory
 by hand; Lantern only stops the agent.
 
+<p align="center">
+  <img src="assets/readme/memory-guard.svg" width="860" alt="Memory guard flow">
+</p>
+<p align="center"><sub><a href="assets/readme/memory-guard.excalidraw">Excalidraw source</a></sub></p>
+
 ### 2. Nightly tidy-up (Dream), with atomic operations only
 
 While you sleep, the model proposes an operation list — merge, retire,
@@ -38,6 +43,11 @@ kept entries survive verbatim, at most 25% of the index leaves in one run,
 protected entries (owner rules, likely secrets) never participate, and one
 Undo restores everything from the pre-run snapshot. The model never touches
 the files itself.
+
+<p align="center">
+  <img src="assets/readme/tidy-up.svg" width="860" alt="Nightly tidy-up flow">
+</p>
+<p align="center"><sub><a href="assets/readme/tidy-up.excalidraw">Excalidraw source</a></sub></p>
 
 ### 3. Read-only patrol and Waits that never expire quietly
 
@@ -51,31 +61,17 @@ with a deadline. Lantern wakes the conversation when it happens — and tells
 you when the deadline passes without it. Waits never expire silently, and an
 event the agent caused itself never counts as arrival.
 
+<p align="center">
+  <img src="assets/readme/wait.svg" width="860" alt="Wait trigger flow">
+</p>
+<p align="center"><sub><a href="assets/readme/wait.excalidraw">Excalidraw source</a></sub></p>
+
 ## Architecture
 
-```mermaid
-flowchart TB
-    subgraph OC["OpenClaw host (pinned)"]
-        AG["Agent runtime"]
-        AUTO["Automation schedules"]
-    end
-    subgraph LP["Lantern plugin (in-process)"]
-        TP["Trusted tool policy<br/>fail-closed interception"]
-    end
-    subgraph LD["Lantern daemon (own OS user)"]
-        HIST["History + audit"]
-        REC["Record registrations"]
-        WAIT["Wait deadlines"]
-        TIDY["Nightly tidy-up"]
-    end
-    MEM["MEMORY.md + memory/<br/>your Markdown, your disk"]
-    AG --> TP
-    TP -->|"unregistered deletion → block"| AG
-    TP --> REC
-    TIDY --> MEM
-    WAIT --> AUTO
-    HIST -.-> MEM
-```
+<p align="center">
+  <img src="assets/readme/architecture.svg" width="860" alt="Lantern architecture">
+</p>
+<p align="center"><sub><a href="assets/readme/architecture.excalidraw">Excalidraw source</a></sub></p>
 
 Two pieces on purpose: the plugin sits on the tool-call path where
 interception must happen; the daemon owns history and state where the agent

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="660" viewBox="0 0 1240 660">
+<rect width="1240" height="660" fill="#ffffff"/>
+<text x="620.0" y="44" font-family="'Comic Sans MS','Segoe Print','PingFang SC','Microsoft YaHei',sans-serif" font-size="30" font-weight="bold" fill="#1e1e1e" text-anchor="middle">Waits that never expire quietly</text>
+<defs><marker id="ah" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L9,3 L0,6 Z" fill="#1e1e1e"/></marker><marker id="ahr" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L9,3 L0,6 Z" fill="#c92a2a"/></marker></defs>
+<rect x="50" y="240" width="240" height="115" rx="14" fill="#ffc9c9" stroke="#1e1e1e" stroke-width="2.6"/>
+<text x="170.0" y="291.98999999999995" font-family="'Comic Sans MS','Segoe Print','PingFang SC','Microsoft YaHei',sans-serif" font-size="19" font-weight="bold" fill="#1e1e1e" text-anchor="middle">“Tell me when</text>
+<text x="170.0" y="316.68999999999994" font-family="'Comic Sans MS','Segoe Print','PingFang SC','Microsoft YaHei',sans-serif" font-size="19" fill="#1e1e1e" text-anchor="middle">the receipt arrives”</text>
+<rect x="370" y="240" width="240" height="115" rx="14" fill="#ffd8a8" stroke="#1e1e1e" stroke-width="2.6"/>
+<text x="490.0" y="291.98999999999995" font-family="'Comic Sans MS','Segoe Print','PingFang SC','Microsoft YaHei',sans-serif" font-size="19" font-weight="bold" fill="#1e1e1e" text-anchor="middle">Register a Wait</text>
+<text x="490.0" y="316.68999999999994" font-family="'Comic Sans MS','Segoe Print','PingFang SC','Microsoft YaHei',sans-serif" font-size="19" fill="#1e1e1e" text-anchor="middle">+ deadline</text>
+<rect x="690" y="240" width="220" height="115" rx="14" fill="#a5d8ff" stroke="#1e1e1e" stroke-width="2.6"/>
+<text x="800.0" y="291.98999999999995" font-family="'Comic Sans MS','Segoe Print','PingFang SC','Microsoft YaHei',sans-serif" font-size="19" font-weight="bold" fill="#1e1e1e" text-anchor="middle">Daemon watches</text>
+<text x="800.0" y="316.68999999999994" font-family="'Comic Sans MS','Segoe Print','PingFang SC','Microsoft YaHei',sans-serif" font-size="19" fill="#1e1e1e" text-anchor="middle">events</text>
+<rect x="980" y="110" width="230" height="110" rx="14" fill="#b2f2bb" stroke="#1e1e1e" stroke-width="2.6"/>
+<text x="1095.0" y="159.78" font-family="'Comic Sans MS','Segoe Print','PingFang SC','Microsoft YaHei',sans-serif" font-size="18" font-weight="bold" fill="#1e1e1e" text-anchor="middle">Event arrives</text>
+<text x="1095.0" y="183.18" font-family="'Comic Sans MS','Segoe Print','PingFang SC','Microsoft YaHei',sans-serif" font-size="18" fill="#1e1e1e" text-anchor="middle">(not self-caused)</text>
+<rect x="980" y="380" width="230" height="110" rx="14" fill="#ffec99" stroke="#1e1e1e" stroke-width="2.6"/>
+<text x="1095.0" y="429.78000000000003" font-family="'Comic Sans MS','Segoe Print','PingFang SC','Microsoft YaHei',sans-serif" font-size="18" font-weight="bold" fill="#1e1e1e" text-anchor="middle">Deadline passes,</text>
+<text x="1095.0" y="453.18" font-family="'Comic Sans MS','Segoe Print','PingFang SC','Microsoft YaHei',sans-serif" font-size="18" fill="#1e1e1e" text-anchor="middle">nothing arrived</text>
+<rect x="660" y="480" width="280" height="100" rx="14" fill="#b2f2bb" stroke="#1e1e1e" stroke-width="2.6"/>
+<text x="800.0" y="524.49" font-family="'Comic Sans MS','Segoe Print','PingFang SC','Microsoft YaHei',sans-serif" font-size="19" font-weight="bold" fill="#1e1e1e" text-anchor="middle">Wake the agent</text>
+<text x="800.0" y="549.19" font-family="'Comic Sans MS','Segoe Print','PingFang SC','Microsoft YaHei',sans-serif" font-size="19" fill="#1e1e1e" text-anchor="middle">→ tell the owner</text>
+<rect x="300" y="480" width="280" height="100" rx="14" fill="#ffd8a8" stroke="#1e1e1e" stroke-width="2.6"/>
+<text x="440.0" y="524.49" font-family="'Comic Sans MS','Segoe Print','PingFang SC','Microsoft YaHei',sans-serif" font-size="19" font-weight="bold" fill="#1e1e1e" text-anchor="middle">Tell the owner:</text>
+<text x="440.0" y="549.19" font-family="'Comic Sans MS','Segoe Print','PingFang SC','Microsoft YaHei',sans-serif" font-size="19" fill="#1e1e1e" text-anchor="middle">it never came</text>
+<path d="M290,297 Q329,302 368,297" fill="none" stroke="#1e1e1e" stroke-width="2.6" stroke-linecap="round" marker-end="url(#ah)"/>
+<path d="M610,297 Q649,302 688,297" fill="none" stroke="#1e1e1e" stroke-width="2.6" stroke-linecap="round" marker-end="url(#ah)"/>
+<path d="M910,270 Q949,229 978,180" fill="none" stroke="#1e1e1e" stroke-width="2.6" stroke-linecap="round" marker-end="url(#ah)"/>
+<path d="M910,330 Q939,379 978,420" fill="none" stroke="#1e1e1e" stroke-width="2.6" stroke-linecap="round" marker-end="url(#ah)"/>
+<path d="M1060,220 Q959,341 880,478" fill="none" stroke="#1e1e1e" stroke-width="2.6" stroke-linecap="round" marker-end="url(#ah)"/>
+<path d="M1020,490 Q800,496 582,530" fill="none" stroke="#1e1e1e" stroke-width="2.6" stroke-linecap="round" marker-end="url(#ah)"/>
+</svg>

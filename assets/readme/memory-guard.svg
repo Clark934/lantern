@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="700" viewBox="0 0 1240 700">
+<rect width="1240" height="700" fill="#ffffff"/>
+<text x="620.0" y="44" font-family="'Comic Sans MS','Segoe Print','PingFang SC','Microsoft YaHei',sans-serif" font-size="30" font-weight="bold" fill="#1e1e1e" text-anchor="middle">Memory that cannot be silently deleted</text>
+<defs><marker id="ah" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L9,3 L0,6 Z" fill="#1e1e1e"/></marker><marker id="ahr" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L9,3 L0,6 Z" fill="#c92a2a"/></marker></defs>
+<rect x="50" y="130" width="230" height="110" rx="14" fill="#a5d8ff" stroke="#1e1e1e" stroke-width="2.6"/>
+<text x="165.0" y="179.2" font-family="'Comic Sans MS','Segoe Print','PingFang SC','Microsoft YaHei',sans-serif" font-size="20" font-weight="bold" fill="#1e1e1e" text-anchor="middle">Agent writes</text>
+<text x="165.0" y="205.2" font-family="'Comic Sans MS','Segoe Print','PingFang SC','Microsoft YaHei',sans-serif" font-size="20" fill="#1e1e1e" text-anchor="middle">MEMORY.md</text>
+<rect x="370" y="130" width="280" height="110" rx="14" fill="#ffd8a8" stroke="#1e1e1e" stroke-width="2.6"/>
+<text x="510.0" y="179.49" font-family="'Comic Sans MS','Segoe Print','PingFang SC','Microsoft YaHei',sans-serif" font-size="19" font-weight="bold" fill="#1e1e1e" text-anchor="middle">Policy diffs entries</text>
+<text x="510.0" y="204.19" font-family="'Comic Sans MS','Segoe Print','PingFang SC','Microsoft YaHei',sans-serif" font-size="19" fill="#1e1e1e" text-anchor="middle">(old vs new, by id)</text>
+<rect x="740" y="130" width="220" height="110" rx="14" fill="#ffec99" stroke="#1e1e1e" stroke-width="2.6"/>
+<text x="850.0" y="192.56" font-family="'Comic Sans MS','Segoe Print','PingFang SC','Microsoft YaHei',sans-serif" font-size="21" fill="#1e1e1e" text-anchor="middle">Net deletion?</text>
+<rect x="740" y="330" width="220" height="110" rx="14" fill="#b2f2bb" stroke="#1e1e1e" stroke-width="2.6"/>
+<text x="850.0" y="379.48999999999995" font-family="'Comic Sans MS','Segoe Print','PingFang SC','Microsoft YaHei',sans-serif" font-size="19" font-weight="bold" fill="#1e1e1e" text-anchor="middle">Write lands</text>
+<text x="850.0" y="404.18999999999994" font-family="'Comic Sans MS','Segoe Print','PingFang SC','Microsoft YaHei',sans-serif" font-size="19" fill="#1e1e1e" text-anchor="middle">append / rewrite OK</text>
+<rect x="370" y="330" width="280" height="110" rx="14" fill="#ffec99" stroke="#1e1e1e" stroke-width="2.6"/>
+<text x="510.0" y="379.48999999999995" font-family="'Comic Sans MS','Segoe Print','PingFang SC','Microsoft YaHei',sans-serif" font-size="19" font-weight="bold" fill="#1e1e1e" text-anchor="middle">Record registered?</text>
+<text x="510.0" y="404.18999999999994" font-family="'Comic Sans MS','Segoe Print','PingFang SC','Microsoft YaHei',sans-serif" font-size="19" fill="#1e1e1e" text-anchor="middle">(single-use, 10 min)</text>
+<rect x="50" y="330" width="230" height="110" rx="14" fill="#b2f2bb" stroke="#1e1e1e" stroke-width="2.6"/>
+<text x="165.0" y="379.48999999999995" font-family="'Comic Sans MS','Segoe Print','PingFang SC','Microsoft YaHei',sans-serif" font-size="19" font-weight="bold" fill="#1e1e1e" text-anchor="middle">Allow + consume</text>
+<text x="165.0" y="404.18999999999994" font-family="'Comic Sans MS','Segoe Print','PingFang SC','Microsoft YaHei',sans-serif" font-size="19" fill="#1e1e1e" text-anchor="middle">the record</text>
+<rect x="370" y="520" width="280" height="110" rx="14" fill="#ffc9c9" stroke="#1e1e1e" stroke-width="2.6"/>
+<text x="510.0" y="569.49" font-family="'Comic Sans MS','Segoe Print','PingFang SC','Microsoft YaHei',sans-serif" font-size="19" font-weight="bold" fill="#1e1e1e" text-anchor="middle">BLOCK + alert owner</text>
+<text x="510.0" y="594.19" font-family="'Comic Sans MS','Segoe Print','PingFang SC','Microsoft YaHei',sans-serif" font-size="19" fill="#1e1e1e" text-anchor="middle">nothing is deleted</text>
+<rect x="990" y="330" width="220" height="110" rx="14" fill="#99e9f2" stroke="#1e1e1e" stroke-width="2.6"/>
+<text x="1100.0" y="369.96" font-family="'Comic Sans MS','Segoe Print','PingFang SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="bold" fill="#1e1e1e" text-anchor="middle">Watcher audits</text>
+<text x="1100.0" y="390.76" font-family="'Comic Sans MS','Segoe Print','PingFang SC','Microsoft YaHei',sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle">the file · history</text>
+<text x="1100.0" y="411.56" font-family="'Comic Sans MS','Segoe Print','PingFang SC','Microsoft YaHei',sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle">kept by daemon</text>
+<path d="M280,185 Q324,190 368,185" fill="none" stroke="#1e1e1e" stroke-width="2.6" stroke-linecap="round" marker-end="url(#ah)"/>
+<path d="M650,185 Q694,190 738,185" fill="none" stroke="#1e1e1e" stroke-width="2.6" stroke-linecap="round" marker-end="url(#ah)"/>
+<path d="M850,240 Q845,284 850,328" fill="none" stroke="#1e1e1e" stroke-width="2.6" stroke-linecap="round" marker-end="url(#ah)"/>
+<text x="885" y="290.0" font-family="'Comic Sans MS','Segoe Print','PingFang SC','Microsoft YaHei',sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle" stroke="#ffffff" stroke-width="4" paint-order="stroke">No</text>
+<path d="M740,205 Q687,277 652,360" fill="none" stroke="#1e1e1e" stroke-width="2.6" stroke-linecap="round" marker-end="url(#ah)"/>
+<text x="715" y="300.0" font-family="'Comic Sans MS','Segoe Print','PingFang SC','Microsoft YaHei',sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle" stroke="#ffffff" stroke-width="4" paint-order="stroke">Yes</text>
+<path d="M370,385 Q326,380 282,385" fill="none" stroke="#1e1e1e" stroke-width="2.6" stroke-linecap="round" marker-end="url(#ah)"/>
+<text x="326.0" y="368.0" font-family="'Comic Sans MS','Segoe Print','PingFang SC','Microsoft YaHei',sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle" stroke="#ffffff" stroke-width="4" paint-order="stroke">Yes</text>
+<path d="M510,440 Q505,479 510,518" fill="none" stroke="#c92a2a" stroke-width="2.6" stroke-linecap="round" marker-end="url(#ahr)"/>
+<text x="545" y="485.0" font-family="'Comic Sans MS','Segoe Print','PingFang SC','Microsoft YaHei',sans-serif" font-size="16" fill="#c92a2a" text-anchor="middle" stroke="#ffffff" stroke-width="4" paint-order="stroke">No</text>
+<path d="M960,360 Q973,372 988,380" fill="none" stroke="#1e1e1e" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="8 6" marker-end="url(#ah)"/>
+<text x="1000" y="520" font-family="'Comic Sans MS','Segoe Print','PingFang SC','Microsoft YaHei',sans-serif" font-size="17" fill="#1e1e1e" text-anchor="middle">Owner edits by hand: always allowed</text>
+</svg>
