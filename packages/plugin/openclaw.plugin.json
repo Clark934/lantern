@@ -1,0 +1,10 @@
+{
+  "id": "lantern",
+  "name": "Lantern",
+  "description": "Trust layer: memory deletion guard, read-only patrol, Wait deadlines.",
+  "contracts": {
+    "trustedToolPolicies": ["lantern-patrol-readonly", "lantern-memory-guard"]
+  },
+  "activation": { "onStartup": true },
+  "configSchema": { "type": "object", "additionalProperties": false }
+}

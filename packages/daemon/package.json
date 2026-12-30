@@ -1,0 +1,7 @@
+{
+  "name": "@lantern/daemon",
+  "version": "0.0.1",
+  "type": "module",
+  "license": "MIT",
+  "main": "src/index.ts"
+}

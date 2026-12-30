@@ -1,0 +1,13 @@
+{
+  "name": "lantern",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "description": "A trust layer for personal agents: memory that cannot be silently deleted, patrols that cannot act, waits that never expire quietly.",
+  "license": "MIT",
+  "engines": { "node": ">=24" },
+  "workspaces": ["packages/plugin", "packages/daemon"],
+  "scripts": {
+    "test": "node --test packages/plugin/test/*.test.ts packages/daemon/test/*.test.ts"
+  }
+}
