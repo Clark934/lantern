@@ -69,9 +69,9 @@ event the agent caused itself never counts as arrival.
 ## Architecture
 
 <p align="center">
-  <img src="assets/readme/architecture.svg" width="860" alt="Lantern architecture">
+  <a href="https://htmlpreview.github.io/?https://github.com/Clark934/lantern/blob/main/docs/architecture.html"><img src="assets/readme/architecture-archify.svg" width="860" alt="Lantern architecture — click for the interactive version"></a>
 </p>
-<p align="center"><sub><a href="assets/readme/architecture.excalidraw">Excalidraw source</a></sub></p>
+<p align="center"><sub><a href="https://htmlpreview.github.io/?https://github.com/Clark934/lantern/blob/main/docs/architecture.html">Interactive version</a> · <a href="docs/architecture.json">Diagram source (Archify JSON)</a> · <a href="assets/readme/architecture.excalidraw">Excalidraw source</a></sub></p>
 
 Two pieces on purpose: the plugin sits on the tool-call path where
 interception must happen; the daemon owns history and state where the agent

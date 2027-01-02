@@ -1,0 +1,299 @@
+{
+  "schema_version": 1,
+  "diagram_type": "architecture",
+  "meta": {
+    "title": "Lantern Architecture",
+    "output": "lantern-architecture.html",
+    "quality_profile": "showcase"
+  },
+  "components": [
+    {
+      "id": "web",
+      "type": "frontend",
+      "label": "Web UI",
+      "sublabel": "chat / memory / inbox",
+      "pos": [
+        40,
+        120
+      ],
+      "size": [
+        150,
+        64
+      ]
+    },
+    {
+      "id": "cli",
+      "type": "frontend",
+      "label": "CLI",
+      "sublabel": "lantern chat/wait/item",
+      "pos": [
+        40,
+        260
+      ],
+      "size": [
+        150,
+        64
+      ]
+    },
+    {
+      "id": "pwa",
+      "type": "frontend",
+      "label": "Phone PWA",
+      "sublabel": "phase 3",
+      "pos": [
+        40,
+        400
+      ],
+      "size": [
+        150,
+        64
+      ],
+      "tag": "later"
+    },
+    {
+      "id": "daemon",
+      "type": "backend",
+      "label": "Local daemon",
+      "sublabel": "sessions / dispatch",
+      "pos": [
+        320,
+        260
+      ],
+      "size": [
+        170,
+        70
+      ]
+    },
+    {
+      "id": "policy",
+      "type": "security",
+      "label": "Policy engine",
+      "sublabel": "readonly / confirm sends",
+      "pos": [
+        320,
+        110
+      ],
+      "size": [
+        170,
+        64
+      ]
+    },
+    {
+      "id": "model",
+      "type": "backend",
+      "label": "Model access",
+      "sublabel": "agent subprocess or API",
+      "pos": [
+        320,
+        410
+      ],
+      "size": [
+        170,
+        64
+      ]
+    },
+    {
+      "id": "memory",
+      "type": "database",
+      "label": "Markdown memory",
+      "sublabel": "MEMORY.md + topics",
+      "pos": [
+        620,
+        110
+      ],
+      "size": [
+        170,
+        64
+      ]
+    },
+    {
+      "id": "state",
+      "type": "database",
+      "label": "SQLite state",
+      "sublabel": "items / triggers / logs",
+      "pos": [
+        620,
+        260
+      ],
+      "size": [
+        170,
+        64
+      ]
+    },
+    {
+      "id": "triggers",
+      "type": "messagebus",
+      "label": "Triggers",
+      "sublabel": "cron / wait / events",
+      "pos": [
+        620,
+        410
+      ],
+      "size": [
+        170,
+        64
+      ]
+    },
+    {
+      "id": "relay",
+      "type": "security",
+      "label": "Tool Relay",
+      "sublabel": "credential injection",
+      "pos": [
+        920,
+        180
+      ],
+      "size": [
+        160,
+        64
+      ]
+    },
+    {
+      "id": "keyring",
+      "type": "security",
+      "label": "OS keyring",
+      "sublabel": "secrets sealed",
+      "pos": [
+        920,
+        320
+      ],
+      "size": [
+        160,
+        64
+      ]
+    },
+    {
+      "id": "connectors",
+      "type": "external",
+      "label": "Connectors",
+      "sublabel": "Gmail / Calendar / GitHub",
+      "pos": [
+        920,
+        460
+      ],
+      "size": [
+        160,
+        64
+      ]
+    }
+  ],
+  "boundaries": [
+    {
+      "kind": "region",
+      "label": "User machine (local-first)",
+      "wraps": [
+        "web",
+        "cli",
+        "daemon",
+        "policy",
+        "model",
+        "memory",
+        "state",
+        "triggers",
+        "relay",
+        "keyring",
+        "pwa"
+      ]
+    }
+  ],
+  "connections": [
+    {
+      "id": "web-daemon",
+      "from": "web",
+      "to": "daemon",
+      "label": "localhost",
+      "variant": "emphasis"
+    },
+    {
+      "id": "cli-daemon",
+      "from": "cli",
+      "to": "daemon"
+    },
+    {
+      "id": "pwa-daemon",
+      "from": "pwa",
+      "to": "daemon",
+      "variant": "dashed"
+    },
+    {
+      "id": "daemon-policy",
+      "from": "daemon",
+      "to": "policy",
+      "label": "every tool call",
+      "fromSide": "top",
+      "toSide": "bottom"
+    },
+    {
+      "id": "daemon-model",
+      "from": "daemon",
+      "to": "model",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "daemon-memory",
+      "from": "daemon",
+      "to": "memory",
+      "label": "read/write"
+    },
+    {
+      "id": "daemon-state",
+      "from": "daemon",
+      "to": "state"
+    },
+    {
+      "id": "triggers-daemon",
+      "from": "triggers",
+      "to": "daemon",
+      "label": "wake",
+      "variant": "dashed"
+    },
+    {
+      "id": "daemon-relay",
+      "from": "daemon",
+      "to": "relay",
+      "label": "tool calls"
+    },
+    {
+      "id": "relay-keyring",
+      "from": "relay",
+      "to": "keyring",
+      "label": "inject",
+      "variant": "security",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "relay-connectors",
+      "from": "relay",
+      "to": "connectors",
+      "variant": "dashed"
+    }
+  ],
+  "cards": [
+    {
+      "dot": "cyan",
+      "title": "Local-first",
+      "items": [
+        "Daemon on user machine",
+        "Memory is human-readable Markdown"
+      ]
+    },
+    {
+      "dot": "emerald",
+      "title": "Mechanism, not prompts",
+      "items": [
+        "Policy engine gates tool calls",
+        "Sends need owner confirmation"
+      ]
+    },
+    {
+      "dot": "rose",
+      "title": "Credentials",
+      "items": [
+        "Secrets in OS keyring",
+        "Agent only gets scoped token via relay"
+      ]
+    }
+  ]
+}

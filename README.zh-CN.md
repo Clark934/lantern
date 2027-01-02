@@ -60,7 +60,7 @@ record_forget，一次性、十分钟过期），否则拦截。整文件覆盖�
 <p align="center">
   <img src="assets/readme/architecture.zh-CN.svg" width="860" alt="Lantern 架构">
 </p>
-<p align="center"><sub><a href="assets/readme/architecture.zh-CN.excalidraw">Excalidraw 源文件</a></sub></p>
+<p align="center"><sub><a href="https://htmlpreview.github.io/?https://github.com/Clark934/lantern/blob/main/docs/architecture.html">交互版架构图</a> · <a href="assets/readme/architecture.zh-CN.excalidraw">Excalidraw 源文件</a></sub></p>
 
 拆两件是有意的：插件在工具调用路径上做拦截，daemon 独占 history 和状态，
 agent 碰不到。与底座的耦合故意压小——trusted tool policy、session 事件、
